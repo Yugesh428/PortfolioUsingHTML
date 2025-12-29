@@ -1,0 +1,249 @@
+
+const require = require(`nodemailer `)
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio - Yugesh Bastola</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <div class="nav">
+      <div class="portfolio">
+        <a href="#"><h1>Portfolio</h1></a>
+        <nav>
+          <a href="#about">About Me</a>
+          <a href="#skills">My Skills</a>
+          <a href="#project">Projects</a>
+          <a href="#contact ">Contact Me</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Section -->
+    <div class="main">
+      <div class="flex main-content">
+        <!-- Left Side: Text Block -->
+        <div class="text-block">
+          <h1>Hello !!!</h1>
+          <h1>It's Me</h1>
+
+          <!-- Animated Name -->
+          <div class="name">
+            <span>Y</span>
+            <span>u</span>
+            <span>g</span>
+            <span>e</span>
+            <span>s</span>
+            <span>h</span>
+            <span>B</span>
+            <span>a</span>
+            <span>s</span>
+            <span>t</span>
+            <span>o</span>
+            <span>l</span>
+            <span>a</span>
+          </div>
+        </div>
+
+        <!-- Right Side: Image -->
+        <div class="image">
+          <img src="developer.jpg" alt="Yugesh Bastola - Developer" />
+        </div>
+      </div>
+    </div>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+      <h1>About Me</h1>
+      <p>
+        I am Yugesh Bastola , a dedicated web developer specializing in crafting
+        modern, responsive, and accessible websites. With a strong foundation in
+        front-end and back-end technologies, I strive to build seamless digital
+        experiences that align with business goals and user needs.
+      </p>
+      <p>
+        My approach focuses on clean, maintainable code, performance
+        optimization, and continuous learning to stay updated with the latest
+        industry trends. I am passionate about leveraging technology to solve
+        real-world problems and deliver value through innovation.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <h1 class="skills">My Skills</h1>
+      <div class="skills-cards">
+        <div class="skill-card">
+          <img src="html.png" alt="HTML5 Icon" />
+          <h2>HTML5</h2>
+          <p>
+            Experienced in writing semantic, accessible, and SEO-friendly markup
+            to build structured web content.
+          </p>
+        </div>
+        <div class="skill-card">
+          <img src="css.png" alt="CSS3 Icon" />
+          <h2>CSS3</h2>
+          <p>
+            Skilled in responsive layouts, animations, and modern styling
+            techniques including Flexbox and Grid.
+          </p>
+        </div>
+        <div class="skill-card">
+          <img src="JavaScript-logo.png" alt="JavaScript Icon" />
+          <h2>JavaScript</h2>
+          <p>
+            Proficient in vanilla JavaScript and frameworks for interactive user
+            interfaces and dynamic web apps.
+          </p>
+        </div>
+        <div class="skill-card">
+          <img src="node.png" alt="Node.js Icon" />
+          <h2>Node.js</h2>
+          <p>
+            Back-end development experience using Node.js, building APIs, and
+            server-side applications.
+          </p>
+        </div>
+        <div class="skill-card">
+          <img src="raect.png" alt="React.js Icon" />
+          <h2>React.js</h2>
+          <p>
+            Skilled in building reactive front-end applications with reusable
+            components and modern architecture.
+          </p>
+        </div>
+        <div class="skill-card">
+          <img src="next-JS-framework.png" alt="Next.js Icon" />
+          <h2>Next.js</h2>
+          <p>
+            Familiar with building server-side rendered and statically generated
+            React applications for high performance.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="projects-section">
+      <h1>Mine Projects</h1>
+      <div class="project-cards">
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="expense tracker.png" alt="Project 1" />
+            </div>
+            <div class="card-back">
+              <p>
+                Project 1: A responsive web app for tracking Cost and
+                Calculating Money.
+              </p>
+              <a
+                href="https://github.com/Yugesh428/Expesne_Tracker_Frontend"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="room.jpg" alt="Project 2" />
+            </div>
+            <div class="card-back">
+              <p>
+                Project 2: This is a room management System online very
+                efficient over time.
+              </p>
+              <a
+                href="https://github.com/Yugesh428/RoomManagementSystem"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="insttitute.jpeg" alt="Project 3" />
+            </div>
+            <div class="card-back">
+              <p>
+                Project 3: This is a full institute Management System in
+                Multinent Architectute
+              </p>
+              <a
+                href="https://github.com/yourusername/project3"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="foodmandu.jpeg" alt="Project 4" />
+            </div>
+            <div class="card-back">
+              <p>
+                Project 4: Foodmandu Practice platform frontend is made by me .
+              </p>
+              <a
+                href="https://github.com/Yugesh428/Foodmandu_clone-"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="bookmanagement.png" alt="Project 5" />
+            </div>
+            <div class="card-back">
+              <p>
+                Project 5: This is a book management system that creates updates
+                and delete books.
+              </p>
+              <a
+                href="https://github.com/yourusername/project5"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h1 class="section-heading">Contact Me</h1>
+      <form class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </body>
+</html>
